@@ -1,0 +1,6 @@
+ID,orderID_ID,productName,quantity,unitPrice,totalPrice
+
+1,1001,"Laptop Sleeve",2,800,1600
+2,1002,"Wireless Mouse",1,1200,1200
+3,1003,"Bluetooth Keyboard",3,1500,4500
+4,1004,"USB-C Charger",2,900,1800
